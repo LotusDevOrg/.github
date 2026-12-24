@@ -35,6 +35,7 @@ Every release lists its checksums, and the list is signed.
 ## Build on Lotus
 
 - **[Add a website to RANK](https://github.com/LotusDevOrg/lotus-extension-modules)**: write the module that puts vote buttons on a site's own pages, in the browser extension. No access to anything else is needed.
+- **[Social networks of RANK](https://github.com/LotusDevOrg/lotus-networks)**: one data file per network says what a link points at. Add a network, or a link that is read wrongly, with its test case.
 - [Quick start for developers](https://lotusia.network/docs/dev-quickstart/)
 - [Take payments on any web page](https://lotusia.network/docs/rankbutton/)
 - [The browser node library](https://lotusia.network/docs/browser-node-library/)
