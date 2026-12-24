@@ -17,7 +17,7 @@
 | **RANK** | Burn XPI to vote for or against profiles, posts and anything else with a name. Votes are public and nobody can remove them. [Documentation](https://lotusia.network/docs/rank/) |
 | **Tokens, NFTs and launch pools** | Create, send and trade them from the wallet. [Tokens](https://lotusia.network/docs/nft/) · [Launch pools](https://lotusia.network/docs/launch/) |
 | **Contracts and games** | Coins locked by rules instead of only a key, and games settled by scripts. [Contracts](https://lotusia.network/docs/contracts/) · [Games](https://lotusia.network/docs/games/) |
-| **Messages and names** | Write to an address or to a name registered on chain. [Messages](https://lotusia.network/docs/voix/) · [Names](https://lotusia.network/docs/book/) |
+| **Messages and names** | Write to an address or to a name registered on chain. [Messages](https://lotusia.network/docs/voix/) · [Names](https://lotusia.network/docs/names/) |
 | **A node in your browser** | Our web pages talk to the network directly: the page itself is a light node. [Documentation](https://lotusia.network/docs/browser-node/) |
 
 ## Get it
@@ -36,7 +36,7 @@ Every release lists its checksums, and the list is signed.
 
 - **[Add a website to RANK](https://github.com/LotusDevOrg/lotus-extension-modules)**: write the module that puts vote buttons on a site's own pages, in the browser extension. No access to anything else is needed.
 - [Quick start for developers](https://lotusia.network/docs/dev-quickstart/)
-- [Take payments on any web page](https://lotusia.network/docs/pay/)
+- [Take payments on any web page](https://lotusia.network/docs/rankbutton/)
 - [The browser node library](https://lotusia.network/docs/browser-node-library/)
 - [Node API](https://lotusia.network/docs/developers/) and [RANK API](https://lotusia.network/docs/api-rank/)
 
